@@ -88,4 +88,4 @@ The notebook contains the complete analysis, visualizations, model development, 
 
 **Project Status:** Completed
 
-**Author:** Aspiring Data Scientist
+**Author:** Sivasakthi S
