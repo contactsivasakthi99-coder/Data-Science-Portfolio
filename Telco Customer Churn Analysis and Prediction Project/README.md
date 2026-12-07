@@ -2,45 +2,53 @@
 
 ## 1. Project Overview
 
-This project analyzes customer churn in a telecommunications company and develops machine learning models to identify customers who are likely to leave the service.
+This project focuses on analyzing customer churn in the telecommunications industry and developing machine learning models to predict customers who are likely to discontinue their services.
 
-The main objective is to understand customer churn patterns and build a predictive model that can help businesses improve customer retention.
+The goal is to identify important churn patterns, understand customer behavior, and build a predictive model that can help businesses improve customer retention.
 
 ## 2. Business Problem
 
-Customer churn affects business revenue and long-term growth. Identifying customers who are likely to leave can help companies take preventive actions and improve customer satisfaction.
+Customer churn can negatively affect business revenue and growth.
 
-## 3. Dataset
+Telecommunication companies need to identify customers who are likely to leave so they can take preventive actions, improve customer satisfaction, and strengthen customer relationships.
+
+This project uses historical customer data to address this business problem through data analysis and machine learning.
+
+## 3. Dataset Overview
 
 - Total records: 7,043 customers
 - Total features: 21
-- Target variable: Churn
+- Target variable: `Churn`
+- Prediction task: Binary Classification
 
-## 4. Tools and Technologies
+## 4. Technologies and Libraries
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+| Category | Tools |
+|---|---|
+| Programming Language | Python |
+| Data Manipulation | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Development Environment | Jupyter Notebook |
 
 ## 5. Project Workflow
 
-1. Data loading and understanding
+1. Data loading and inspection
 2. Data cleaning and preprocessing
 3. Exploratory Data Analysis (EDA)
-4. Data visualization
+4. Customer churn visualization
 5. Feature encoding and preparation
-6. Model building
-7. Model comparison
-8. Class balancing
-9. Hyperparameter tuning
-10. Final model evaluation
-11. Business recommendations
+6. Training and testing data preparation
+7. Machine learning model development
+8. Model comparison
+9. Class imbalance handling
+10. Hyperparameter tuning
+11. Model evaluation
+12. Business recommendations
 
 ## 6. Machine Learning Models
+
+The following models were developed and evaluated:
 
 - Logistic Regression
 - Balanced Logistic Regression
@@ -48,11 +56,15 @@ Customer churn affects business revenue and long-term growth. Identifying custom
 - Balanced Random Forest
 - Tuned Random Forest
 
-## 7. Final Model Results
+## 7. Final Model Selection
 
 **Selected Model: Balanced Logistic Regression**
 
-| Evaluation Metric | Result |
+The Balanced Logistic Regression model was selected because identifying customers who are likely to churn was the primary business objective.
+
+### Model Performance
+
+| Evaluation Metric | Score |
 |---|---:|
 | Accuracy | 73.39% |
 | Churn Precision | 49.92% |
@@ -60,32 +72,37 @@ Customer churn affects business revenue and long-term growth. Identifying custom
 | Churn F1-Score | 61.38% |
 | ROC-AUC | 84.18% |
 
-The final model identifies approximately 80% of actual customers who churned in the test dataset.
+### Key Finding
+
+The model identifies approximately 79.68% of actual churn customers in the test dataset.
+
+This makes it useful for identifying potential churners. However, its precision indicates that some customers predicted to churn may actually stay. Further improvements could reduce these false-positive predictions.
 
 ## 8. Business Recommendations
 
-- Identify customers with a high risk of churn.
-- Develop targeted customer retention offers.
-- Monitor customer contract and payment patterns.
-- Improve customer support and service experience.
-- Regularly evaluate and improve the prediction model.
+Based on the analysis, businesses could:
+
+- Identify customers with a high probability of churn.
+- Develop targeted customer retention campaigns.
+- Monitor customer contract and payment behavior.
+- Improve customer support and service quality.
+- Regularly monitor model performance and update the model when new data becomes available.
 
 ## 9. Limitations and Future Improvements
 
 - Improve churn prediction precision.
 - Reduce false-positive predictions.
 - Explore additional machine learning algorithms.
-- Optimize prediction thresholds.
-- Monitor model performance with new customer data.
+- Experiment with different classification thresholds.
+- Validate model performance on new customer data.
 
-## 10. Project Files
+## 10. Project File
 
-**Jupyter Notebook:** `Telco Customer Churn Analysis.ipynb`
+**Jupyter Notebook:** [Telco Customer Churn Analysis.ipynb](./Telco%20Customer%20Churn%20Analysis.ipynb)
 
-The notebook contains the complete analysis, visualizations, model development, and evaluation.
+The notebook contains the complete data analysis, visualizations, preprocessing, model development, hyperparameter tuning, and evaluation.
 
 ---
 
-**Project Status:** Completed
-
-**Author:** Sivasakthi S
+**Project Status:** Completed  
+**Project Category:** Data Science | Machine Learning | Classification
